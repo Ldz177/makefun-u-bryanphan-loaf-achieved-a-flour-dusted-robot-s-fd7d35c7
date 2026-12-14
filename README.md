@@ -17,7 +17,11 @@ Four candidate pictures were generated and compared on character charm,
 comedic timing and visual clarity; this frame won for the biggest hopeful
 face, the literally glowing proud squint, and the cleanest silhouette. The
 final image is 1024×1024 PNG, embedded in `main.py` as base64 so the program
-is self-contained and uses only the Python standard library.
+is self-contained and uses only the Python standard library. The base64 is
+stored as a few very long lines rather than thousands of wrapped ones, so
+the file stays short and the authored logic stays readable; `main.py`
+self-checks the decoded PNG's magic, dimensions, size and SHA-256 before
+writing anything.
 
 ## Run it
 

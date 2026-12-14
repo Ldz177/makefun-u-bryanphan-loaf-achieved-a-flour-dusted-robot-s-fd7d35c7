@@ -1,3 +1,10 @@
+# Local working files: candidate pictures, payload scratch, kit bits.
+# None of this ships; main.py embeds the finished picture itself.
 dev/
+
+# Where main.py writes entry.png on a local run without /output.
 output/
+
+# Python bytecode from local runs.
 __pycache__/
+*.pyc
